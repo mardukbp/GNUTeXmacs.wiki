@@ -1,1 +1,1 @@
-Welcome to the GNUTeXmacs wiki!
+This is my personal TeXmacs wiki. Hopefully fellow TeXmacs users will find something useful in it.

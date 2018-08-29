@@ -1,4 +1,4 @@
-**Note: When running on OpenSuse 42.3, TeXmacs will still [crash](https://savannah.gnu.org/bugs/?54513), but it is much more stable than it is under other Linux distros**
+**Note: When running on OpenSuse 42.3, TeXmacs will still [crash](https://savannah.gnu.org/bugs/?54513), but it is much more stable than it is under other Linux distros**.
 
 For some reason, TeXmacs is specially stable when compiled in OpenSuse Leap 42.3. In the following I will show how to install this OS into a directory. No root privileges required. 
 

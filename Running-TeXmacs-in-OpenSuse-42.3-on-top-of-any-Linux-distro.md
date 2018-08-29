@@ -1,9 +1,38 @@
-For some reason, the only Linux distro (AFAIK) in which the TeXmacs GUI does not crash (in my experience) is OpenSuse Leap 42.3. Fortunately, it is possible to install this OS into a directory and work happily with TeXmacs. No root privileges required.
+For some reason, the only Linux distro (AFAIK) in which the TeXmacs GUI does not crash (in my experience) is OpenSuse Leap 42.3. Fortunately, it is possible to install this OS into a directory and work happily with TeXmacs. No root privileges required. 
 
-Before continuing, read the [DISCLAIMER](). If you continue reading, it means that you have read the [DISCLAIMER]().
+It is assumed that you are running some 64-bit Linux distro compiled in the 21st century and that you have some basic knowledge of the Linux command line.
+
+Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading, it means that you have read the [DISCLAIMER](../DISCLAIMER).
 
 1. [Download proot](https://github.com/proot-me/proot-static-build/releases). Currently, the latest version is `proot_5.1.1_x86_64_rc2`. In the following, I will assume you renamed it `proot`.
 
 2. `chmod +x /path/to/proot`
 
-3.   
+3. [Download](https://uk.images.linuxcontainers.org/images/opensuse/42.3/amd64/default/) the file `rootfs.tar.xz` corresponding to the root filesystem of OpenSuse 42.3.
+
+4. Extract the files from the archive.
+
+5. `proot -S rootfs`
+
+**From now on, the shell prompt corresponds to the PRoot environment, not to your host OS.**
+
+6. `zypper refresh`
+
+7. `zypper install ca-certificates`
+
+8. `zypper addrepo -f https://download.opensuse.org/repositories/Publishing/openSUSE_Leap_42.3/ publishing`
+
+9. `zypper refresh`
+
+10. `zypper si TeXmacs`
+
+11. `zypper install git glibc-locale`
+
+12. `git clone https://github.com/texmacs/GNUTeXmacs.git`
+
+13. `cd GNUTeXmacs`
+
+14. `./configure`
+
+15. `make` (add `-j4` if you have a computer with more than one core)
+

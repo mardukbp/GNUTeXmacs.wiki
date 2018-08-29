@@ -105,3 +105,5 @@ Icon=GNU.png
 ```
 
 For the icon, I use the [GNU logo](https://upload.wikimedia.org/wikipedia/en/thumb/2/22/Heckert_GNU_white.svg/148px-Heckert_GNU_white.svg.png), which must be stored in `~/.local/share/icons`.
+
+Do not forget to `chmod +x` the following files: `texmacs-launcher`, `suse`, `opensuse-setup`.

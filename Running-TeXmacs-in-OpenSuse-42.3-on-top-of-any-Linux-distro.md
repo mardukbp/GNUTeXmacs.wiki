@@ -12,7 +12,7 @@ Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading
 
 4. Extract the files from the archive.
 
-5. `proot -S rootfs`
+5. `proot -S rootfs bash`
 
 **From now on, the shell prompt corresponds to the PRoot environment, not to your host OS.**
 
@@ -39,6 +39,8 @@ Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading
 16. `C-d`
 
 **Now create the following files using your favorite text editor**
+
+Do not forget to adjust the paths accordingly. Also, take into account that all paths are absolute within the OpenSuse filesystem. Your host system knows nothing about TeXmacs. Only the `$HOME` directory is common to both operating systems.
 
 `texmacs-launcher`
 

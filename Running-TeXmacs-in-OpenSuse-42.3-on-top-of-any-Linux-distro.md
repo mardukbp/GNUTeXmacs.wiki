@@ -36,3 +36,20 @@ Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading
 
 15. `make` (add `-j4` if you have a computer with more than one core)
 
+16. `C-d`
+
+**Now create the following files using your favorite text editor**
+
+`texmacs-launcher`
+
+```bash
+#!/usr/bin/env bash
+
+export TEXMACS_PATH=/path/to/GNUTeXmacs/TeXmacs
+
+export TEXMACS_HOME_PATH=$HOME/.TeXmacs
+
+export PATH=$PATH:$TEXMACS_PATH/bin
+
+texmacs "$1"
+```

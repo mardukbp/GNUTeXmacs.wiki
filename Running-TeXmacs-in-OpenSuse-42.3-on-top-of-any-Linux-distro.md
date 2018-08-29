@@ -1,4 +1,4 @@
-For some reason, the only Linux distro (AFAIK) in which the TeXmacs GUI does not crash (in my experience) is OpenSuse Leap 42.3. Fortunately, it is possible to install this OS into a directory and work happily with TeXmacs. No root privileges required. 
+For some reason, TeXmacs is specially stable when compiled in OpenSuse Leap 42.3. In the following I will show how to install this OS into a directory. No root privileges required. 
 
 It is assumed that you are running some 64-bit Linux distro compiled in the 21st century and that you have some basic knowledge of the Linux command line.
 

@@ -86,8 +86,22 @@ else
 fi
 ```
 
-`.opensuse.bashrc`
+`~/.opensuse.bashrc`
 
 ```bash
 PS1='\[\e[1;34m\][OpenSUSE \W]\$\[\e[0m\] '
 ```
+
+`~/.local/share/applications/TeXmacs.desktop`
+
+```
+[Desktop Entry]
+Comment=
+Terminal=false
+Name=TeXmacs
+Exec=/path/to/suse /path/to/texmacs-launcher
+Type=Application
+Icon=GNU.png
+```
+
+For the icon, I use the [GNU logo](https://upload.wikimedia.org/wikipedia/en/thumb/2/22/Heckert_GNU_white.svg/148px-Heckert_GNU_white.svg.png), which must be stored in `~/.local/share/icons`.

@@ -12,7 +12,7 @@ Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading
 
 4. Extract the files from the archive.
 
-5. `proot -S rootfs bash`
+5. `/path/to/proot -S /path/to/rootfs bash`
 
 **From now on, the shell prompt corresponds to the PRoot environment, not to your host OS.**
 

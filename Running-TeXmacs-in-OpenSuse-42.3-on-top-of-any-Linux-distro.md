@@ -4,8 +4,6 @@ For some reason, TeXmacs is specially stable when compiled in OpenSuse Leap 42.3
 
 It is assumed that you are running some 64-bit Linux distro compiled in the 21st century and that you have some basic knowledge of the Linux command line.
 
-Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading, it means that you have read the [DISCLAIMER](../DISCLAIMER).
-
 1. [Download proot](https://github.com/proot-me/proot-static-build/releases). Currently, the latest version is `proot_5.1.1_x86_64_rc2`. In the following, I will assume you renamed it `proot`.
 
 2. `chmod +x /path/to/proot`

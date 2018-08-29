@@ -28,7 +28,7 @@ Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading
 
 11. `zypper install git glibc-locale`
 
-12. `git clone https://github.com/texmacs/GNUTeXmacs.git`
+12. `git clone https://github.com/texmacs/GNUTeXmacs.git -b v1.99.7`
 
 13. `cd GNUTeXmacs`
 

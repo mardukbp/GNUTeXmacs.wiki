@@ -114,10 +114,11 @@ If you are using Gnome, press `Alt+F2` and at the prompt type `r`. Now TeXmacs i
 
 It is also recommended to setup a keybinding to execute `/path/to/suse /path/to/texmacs-launcher`.
 
-If you want to install Maxima or any other program you want to use from TeXmacs do the following:
+If you want to install [Maxima](../Maxima) or any other program you want to use from TeXmacs do the following:
 
-1. `suse -S`
+1. `/path/to/suse -S`
 
-2. `zypper install maxima`
+2. `zypper install package`
 
 3. `C-d`
+

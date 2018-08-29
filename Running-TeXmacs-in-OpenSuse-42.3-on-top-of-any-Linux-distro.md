@@ -53,3 +53,20 @@ export PATH=$PATH:$TEXMACS_PATH/bin
 
 texmacs "$1"
 ```
+
+`suse`
+
+```bash
+#!/usr/bin/env bash
+
+PROOT=/path/to/proot
+ROOTFS=/path/to/rootfs
+PROC="-b /proc/self:/proc/self"
+
+if [ "$1" == "-S" ]
+then
+    $PROOT -S $ROOTFS /path/to/opensuse-setup 
+else
+    $PROOT $PROC -R $ROOTFS /path/to/opensuse-setup "$1" 
+fi
+```

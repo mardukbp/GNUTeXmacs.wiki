@@ -70,3 +70,24 @@ else
     $PROOT $PROC -R $ROOTFS /path/to/opensuse-setup "$1" 
 fi
 ```
+
+`opensuse-setup`
+
+```bash
+#!/usr/bin/env bash
+
+RCFILE=$HOME/.opensuse.bashrc
+
+if [[ -z "$@" ]]
+then
+    /bin/bash --rcfile $RCFILE
+else
+    /bin/bash --rcfile $RCFILE -ci "$@"
+fi
+```
+
+`.opensuse.bashrc`
+
+```bash
+PS1='\[\e[1;34m\][OpenSUSE \W]\$\[\e[0m\] '
+```

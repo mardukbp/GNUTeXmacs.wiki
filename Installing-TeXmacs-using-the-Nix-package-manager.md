@@ -12,6 +12,6 @@ In order to have a fully functioning TeXmacs do the following:
 
 2. `nix-env -i glibc-locales`
 
-Add this line to your `~/.bashrc`:
+3. Add this line to your `~/.bashrc`:
 
 `export LOCALE_ARCHIVE="$(nix-env --installed --no-name --out-path --query glibc-locales)/lib/locale/locale-archive"`

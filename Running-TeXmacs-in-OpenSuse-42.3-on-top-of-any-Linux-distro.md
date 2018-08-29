@@ -42,6 +42,8 @@ Before continuing, read the [DISCLAIMER](../DISCLAIMER). If you continue reading
 
 Do not forget to adjust the paths accordingly. Also, take into account that all paths are absolute within the OpenSuse filesystem. Your host system knows nothing about TeXmacs. Only the `$HOME` directory is common to both operating systems.
 
+Do not forget to `chmod +x` the following files: `texmacs-launcher`, `suse`, `opensuse-setup`.
+
 `texmacs-launcher`
 
 ```bash
@@ -107,8 +109,6 @@ Icon=GNU.png
 ```
 
 For the icon, I use the [GNU logo](https://upload.wikimedia.org/wikipedia/en/thumb/2/22/Heckert_GNU_white.svg/148px-Heckert_GNU_white.svg.png), which must be stored in `~/.local/share/icons`.
-
-Do not forget to `chmod +x` the following files: `texmacs-launcher`, `suse`, `opensuse-setup`.
 
 If you are using Gnome, press `Alt+F2` and at the prompt type `r`. Now TeXmacs is available in the Gnome Shell launcher.
 
